@@ -1,0 +1,160 @@
+#top {
+  width: 100%;
+  display: flex;
+  height: 40px;
+}
+.t-logo img {
+  height: 40px;
+}
+.t-nav {
+  padding-left: 65%;
+  padding-top: 20px;
+}
+.t-nav a {
+  padding-left: 15px;
+  color: black !important;
+  text-decoration: none !important;
+}
+.t-nav a:hover {
+  color: grey !important;
+  text-decoration: underline !important;
+}
+#bottom {
+  /* background-color: green; */
+  height: 30px;
+  display: flex;
+  padding-bottom: 30px;
+}
+.b-logo img {
+  width: 100px;
+  height: 60px;
+  padding-top: 10px;
+}
+.b-logo {
+  padding-top: 10px;
+  display: flex;
+}
+.b-nav {
+  /* background-color: black; */
+  padding-top: 35px;
+  font-size: x-large;
+  text-align: center;
+  padding-left: 200px;
+}
+.b-nav a {
+  padding-left: 25px;
+  color: black !important;
+  text-decoration: none !important;
+}
+.b-nav a:hover {
+  color: grey !important;
+  text-decoration: underline !important;
+}
+.b-snav {
+  display: flex;
+  padding-top: 40px;
+  padding-left: 150px;
+}
+.b-snav a {
+  padding-left: 15px;
+  color: black !important;
+  text-decoration: none !important;
+}
+.b-snav a:hover {
+  color: grey !important;
+  text-decoration: underline !important;
+}
+.b-snav img {
+  height: 20px;
+  width: 20px;
+}
+#m-video {
+  width: 100%;
+  height: 500px;
+}
+
+#m-video video {
+  width: 100%;
+  height: 100%;
+  object-fit: FILL;
+}
+#promo {
+  padding-top: 20px;
+  display: flex;
+  padding-left: 150px;
+  position: relative;
+  gap: 30px;
+}
+#promo img {
+  width: 500px;
+  height: 450px;
+  gap: 30px;
+}
+.p-text1 {
+  position: absolute;
+  bottom: 10px;
+  left: 170px;
+  color: black;
+  pointer-events: none;
+}
+.p-text2 {
+  position: absolute;
+  bottom: 10px;
+  left: 700px;
+  color: black;
+  pointer-events: none;
+}
+#promo p {
+  font-style: bold;
+  font-size: x-large;
+}
+#extra {
+  display: flex;
+}
+#extra .e-promo img {
+  height: 400px;
+  padding-left: 40px;
+  padding-top: 70px;
+  width: 400px;
+}
+.e-promo {
+  position: relative;
+}
+.t-button {
+  position: absolute;
+  bottom: 10px;
+  left: 50px;
+}
+footer a {
+  color: black !important;
+  text-decoration: none !important;
+  padding-left: 50px;
+  font-size: large;
+  font-weight: bold;
+}
+footer a:hover {
+  color: grey !important;
+  text-decoration: underline !important;
+}
+#tablebody {
+  background-image: url(tl.jpg);
+  color: white;
+  background-size: cover;
+}
+#main-table h1 {
+  text-align: center;
+}
+main #tablesheet {
+  display: flex;
+  gap: 40px;
+  padding-left: 100px;
+}
+#th1 {
+  text-align: center;
+  font-size: large;
+  background-color: red;
+}
+td {
+  padding: 6px;
+  padding-left: 50px;
+}
